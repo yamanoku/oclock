@@ -10,8 +10,8 @@ This is a project template for [Svelte](https://svelte.dev) apps. It lives at ht
 
 ## Contents
 
-- [O'clock App](https://oclock.yamanoku.net/)
-- [Seconds Only Version](https://oclock.yamanoku.net/seconds)
+- [O'clock App](https://oclock.yamanoku.app/)
+- [Seconds Only Version](https://oclock.yamanoku.app/seconds)
 
 ## Get started
 
